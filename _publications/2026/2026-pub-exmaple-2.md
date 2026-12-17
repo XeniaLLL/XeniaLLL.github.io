@@ -18,7 +18,8 @@ authors:
   - Deval Pandya
   - Xiaoxiao Li
   
-
+has_eq_contrib:
+  true
 links:
   Code:  https://github.com/Nanboy-Ronan/RVCBench
   Paper: https://openreview.net/pdf?id=ByGhl9qdO1

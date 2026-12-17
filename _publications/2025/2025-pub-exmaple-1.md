@@ -22,7 +22,8 @@ authors:
   - Chaochao Chen
   - Xiaolin Zheng†
   - Tat-Seng Chua
-  
+has_eq_contrib:
+  true
 links:
   Code: https://github.com/PengyangZhou/FOCoOp.git
   Paper: https://openreview.net/forum?id=XCLZgbm99O

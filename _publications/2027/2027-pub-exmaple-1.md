@@ -18,7 +18,8 @@ authors:
   - Holger R Roth†
   - Xiaoxiao Li†
   
-
+has_eq_contrib:
+  true
 links:
   Code:  https://github.com/SYannL/nvdamas
   Paper: https://openreview.net/pdf?id=wDZxaA4hwz
