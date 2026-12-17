@@ -25,5 +25,5 @@ links:
   Code:  
   Paper: https://openreview.net/forum?id=fQqNvvyxKA
 #  Poster: assets/images/poster/icml2024-ws.jpeg
-  Cite: assets/bibtex/liao2026cpinj.bib.bib
+  Cite: assets/bibtex/liao2026cpinj.bib
 ---
